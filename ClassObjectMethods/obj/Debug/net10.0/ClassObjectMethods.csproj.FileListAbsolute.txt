@@ -1,0 +1,15 @@
+C:\Users\LOQ\Downloads\Application Development week4\ClassObjectMethods\bin\Debug\net10.0\ClassObjectMethods.exe
+C:\Users\LOQ\Downloads\Application Development week4\ClassObjectMethods\bin\Debug\net10.0\ClassObjectMethods.deps.json
+C:\Users\LOQ\Downloads\Application Development week4\ClassObjectMethods\bin\Debug\net10.0\ClassObjectMethods.runtimeconfig.json
+C:\Users\LOQ\Downloads\Application Development week4\ClassObjectMethods\bin\Debug\net10.0\ClassObjectMethods.dll
+C:\Users\LOQ\Downloads\Application Development week4\ClassObjectMethods\bin\Debug\net10.0\ClassObjectMethods.pdb
+C:\Users\LOQ\Downloads\Application Development week4\ClassObjectMethods\obj\Debug\net10.0\ClassObjectMethods.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LOQ\Downloads\Application Development week4\ClassObjectMethods\obj\Debug\net10.0\ClassObjectMethods.AssemblyInfoInputs.cache
+C:\Users\LOQ\Downloads\Application Development week4\ClassObjectMethods\obj\Debug\net10.0\ClassObjectMethods.AssemblyInfo.cs
+C:\Users\LOQ\Downloads\Application Development week4\ClassObjectMethods\obj\Debug\net10.0\ClassObjectMethods.csproj.CoreCompileInputs.cache
+C:\Users\LOQ\Downloads\Application Development week4\ClassObjectMethods\obj\Debug\net10.0\ClassObjectMethods.sourcelink.json
+C:\Users\LOQ\Downloads\Application Development week4\ClassObjectMethods\obj\Debug\net10.0\ClassObjectMethods.dll
+C:\Users\LOQ\Downloads\Application Development week4\ClassObjectMethods\obj\Debug\net10.0\refint\ClassObjectMethods.dll
+C:\Users\LOQ\Downloads\Application Development week4\ClassObjectMethods\obj\Debug\net10.0\ClassObjectMethods.pdb
+C:\Users\LOQ\Downloads\Application Development week4\ClassObjectMethods\obj\Debug\net10.0\ClassObjectMethods.genruntimeconfig.cache
+C:\Users\LOQ\Downloads\Application Development week4\ClassObjectMethods\obj\Debug\net10.0\ref\ClassObjectMethods.dll
